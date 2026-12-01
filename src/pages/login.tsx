@@ -20,7 +20,7 @@ export default function LoginScreen() {
       if (!success) {
         Alert.alert(t('loginError'), t('invalidCredentials'));
       }
-    } catch (error) {
+    } catch {
       Alert.alert(t('loginError'), t('networkError'));
     } finally {
       setIsLoading(false);

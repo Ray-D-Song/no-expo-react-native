@@ -57,7 +57,7 @@ const BottomPicker = forwardRef<BottomSheet, BottomPickerProps>(({
         <View style={{ padding: 16 }}>
           <Picker
             selectedValue={value}
-            onValueChange={(itemValue, itemIndex) =>
+            onValueChange={(itemValue) =>
               setValue(itemValue)
             }
             style={{

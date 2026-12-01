@@ -13,6 +13,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `yarn webview:dev` - Start Rsbuild development server for webview components
 - `yarn lint` - Run ESLint
 - `yarn lint:fix` - Run ESLint with auto-fix
+- `yarn typecheck` - Run TypeScript type checking
 - `yarn test` - Run Jest tests
 - `yarn clean` - Clean React Native cache and build artifacts
 
@@ -24,8 +25,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Project Architecture
 
 ### Technology Stack
-- **React Native 0.79.2** - Cross-platform mobile framework
-- **NativeWind 4.x** - Tailwind CSS for React Native
+- **React Native 0.88.1** - Cross-platform mobile framework (New Architecture)
+- **React 19.3** - UI library
+- **NativeWind 4.2.x** - Tailwind CSS v3 for React Native
+- **React Native Reanimated 4.x + Worklets** - UI-thread animations
 - **React Navigation 7.x** - Navigation with bottom tabs
 - **i18next** - Internationalization with English and Chinese support
 - **SWR** - Data fetching and caching
@@ -100,7 +103,7 @@ src/
 - Place tests in `__tests__/` directory or colocated with components
 
 ### Build Requirements
-- Node.js >= 18
+- Node.js >= 22.11.0
 - React Native CLI for mobile development
 - iOS: Xcode and CocoaPods
 - Android: Android Studio and SDK
